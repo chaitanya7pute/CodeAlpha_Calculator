@@ -1,0 +1,150 @@
+/* Task 2: Calculator */
+
+/* Page background */
+body {
+
+    /*  Makes body a flex container.*/
+  display: flex;
+
+    /* Centers content horizontally.*/
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+
+    /* Gradient background (dark blue shades).*/
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: 'Segoe UI', sans-serif;
+  
+    /* Removes default margin. */
+  margin: 0;
+}
+
+/* Calculator container */
+  /* Targets calculator box.*/
+.calculator {
+
+    /* Dark background. */
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 25px;
+
+    /* Shadow effect.*/
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  width: 340px;
+}
+
+/* Display screen */
+  /* Adds spacing below display.*/
+.display {
+  margin-bottom: 20px;
+}
+
+  /*  Styles the input field:*/
+#display {
+
+    /* Almost full width. */
+  width: 91%;
+
+    /* Tall enough for numbers.*/
+  height: 70px;
+
+    /* Large text.*/
+  font-size: 2rem;
+  text-align: right;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+
+    /* Black background. */
+  background: #000;
+
+    /* Green text (digital style).*/
+  color: #0f0; /* green digital style */
+
+    /*  Inner glow effect. */
+  box-shadow: inset 0 0 10px rgba(0,255,0,0.5);
+}
+
+/* Buttons grid */
+.buttons {
+
+    /* Buttons arranged in grid. */
+  display: grid;
+
+    /* 4 equal columns. */
+  grid-template-columns: repeat(4, 1fr);
+  
+    /* Space between buttons. */
+  gap: 12px;
+}
+
+/* General button style */
+button {
+  padding: 20px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+
+    /* Dark gray background. */
+  background: #2e2e2e;
+
+    /* White text. */
+  color: #fff;
+
+    /* Smooth hover effect. */
+  transition: all 0.2s ease;
+
+    /* box-shadow: ... → Shadow effect.*/
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+  /* Changes background & slightly enlarges button.*/
+button:hover {
+  background: #3e3e3e;
+  transform: scale(1.05);
+}
+
+/* Operator buttons */
+  /* Orange background for operators (+, −, ×, ÷). */
+.operator {
+  background: #ff9800;
+}
+
+  /* Lighter orange on hover. */
+.operator:hover {
+  background: #ffa726;
+}
+
+/* Function buttons (C, ⌫) */
+  /* Red background for functions (C, ⌫). */
+.function {
+  background: #f44336;
+}
+
+  /* Lighter red on hover. */
+.function:hover {
+  background: #ef5350;
+}
+
+/* Equals button */
+.equals {
+    /* Green background for equals button. */
+  background: #4caf50;
+
+    /* Button is taller, spans 2 rows. */
+  grid-row: span 2;
+}
+
+  /* Lighter green on hover. */
+.equals:hover {
+  background: #66bb6a;
+}
+
+/* Zero button spans two columns */
+.zero {
+
+    /*  Zero button is wider, spans 2 columns. */
+  grid-column: span 2;
+}

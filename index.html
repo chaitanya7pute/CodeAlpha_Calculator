@@ -1,0 +1,93 @@
+<!-- Task 2: Calculator-->
+
+  <!--Declares this file is an HTML5 document. Required at the top.-->
+<!DOCTYPE html>
+
+  <!--<html> → Root element of the page.-->
+  <!--lang="en" → Language is English (helps accessibility & search engines).-->
+<html lang="en">
+<head>
+
+    <!-- Sets character encoding to UTF-8 (supports emojis, symbols, all languages).-->
+  <meta charset="UTF-8">
+
+    <!--<meta name="viewport"...> → Makes the page responsive on mobile devices.-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🧮 Modern Calculator</title>
+
+    <!-- Connects external CSS file for styling. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- A container (division) with class calculator (used for styling).-->
+  <div class="calculator">
+
+      <!-- Container for the calculator screen.-->
+    <div class="display">
+
+        <!-- <input type="text"> → Input box to show numbers.-->
+        <!-- id="display" → Unique identifier for JavaScript to access.-->
+        <!-- disabled → User cannot type directly; only buttons update it.-->
+      <input type="text" id="display" disabled>
+    </div>
+
+      <!-- Container for all calculator buttons.-->
+    <div class="buttons">
+
+        <!--<button> → Creates a clickable button.-->
+        <!--class="function" → Styling class for function buttons.-->
+        <!-- onclick="clearDisplay()" → Calls JavaScript function clearDisplay() when clicked.-->
+        <!--"C" → Label for clear button.-->
+        <!--"⌫" → Backspace symbol (delete last character).-->
+      <button class="function" onclick="clearDisplay()">C</button>
+      <button class="function" onclick="deleteLast()">⌫</button>
+      
+          <!--class="operator" → Styling class for operators.-->
+          <!-- onclick="appendOperator('/')" → Calls JS function to add division operator.-->
+      <button class="operator" onclick="appendOperator('/')">÷</button>
+      <button class="operator" onclick="appendOperator('*')">×</button>
+
+          <!-- Each button calls appendNumber('X') → Adds that digit to display.-->
+      <button onclick="appendNumber('7')">7</button>
+      <button onclick="appendNumber('8')">8</button>
+      <button onclick="appendNumber('9')">9</button>
+
+          <!-- "−" → Minus operator button. -->
+      <button class="operator" onclick="appendOperator('-')">−</button>
+
+          <!-- Same logic: numbers 4, 5, 6.-->
+      <button onclick="appendNumber('4')">4</button>
+      <button onclick="appendNumber('5')">5</button>
+      <button onclick="appendNumber('6')">6</button>
+
+          <!-- "+" → Plus operator button.-->
+      <button class="operator" onclick="appendOperator('+')">+</button>
+
+          <!-- Numbers 1, 2, 3. -->
+          <!-- class="equals" → Special styling for equals button. -->
+          <!-- onclick="calculateResult()" → Runs JS function to evaluate expression. -->
+      <button onclick="appendNumber('1')">1</button>
+      <button onclick="appendNumber('2')">2</button>
+      <button onclick="appendNumber('3')">3</button>
+      <button class="equals" onclick="calculateResult()">=</button>
+
+          <!-- "0" → Zero button, styled differently (class="zero"). -->
+          <!-- "." → Decimal point button. -->
+      <button onclick="appendNumber('0')" class="zero">0</button>
+      <button onclick="appendNumber('.')">.</button>
+    
+          <!-- Closes buttons container. -->
+    </div>
+
+      <!-- Closes calculator container.-->
+  </div>
+
+    <!-- Links external JavaScript file for logic. -->
+  <script src="script.js"></script>
+
+  <!-- End of body.-->
+</body>
+
+  <!-- End of HTML document. -->
+</html>
